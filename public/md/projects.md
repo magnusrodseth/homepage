@@ -4,13 +4,13 @@ A collection of professional work and open source projects.
 
 ## Professional experience
 
-### Full-stack Developer at Capra Consulting
+### AI Tech Lead at Pureservice
 
-December 2025 – present · Oslo, Norway
+December 2026 – present · Oslo, Norway
 
-As a consultant from Capra, building 'Hei, huset!' for Gjensidige Forsikring: a conversational AI assistant that lets homeowners 'talk to their house' and get personalized maintenance plans and advice from their own property documents and structured housing data. I am also a technical driver for the team's AI-first way of working and a contributor to Gjensidige's group-wide AI strategy.
+I own the AI direction at Pureservice, a Nordic service management platform that public sector organisations and businesses use to receive, route and resolve internal requests. My job is to get AI features into customers' hands, implemented, tested and measured, and to help the whole company work AI-first.
 
-Tech: Python, FastAPI, LangGraph, LangChain, Azure OpenAI, RAG, pgvector, PostgreSQL, React, TypeScript, MLflow, Kubernetes (AKS), ArgoCD
+Tech: C#, .NET, Azure OpenAI, Microsoft Agent Framework, SQL Server, Azure, Terraform
 
 ### Founder & Sole Developer at Eden Stack
 
@@ -25,6 +25,14 @@ Tech: TypeScript, Bun, TanStack Start, Elysia, Expo, Neon PostgreSQL, Drizzle OR
 July 2025 – present · Trondheim, Norway
 
 Contributing to the strategic direction and governance of Junior Consulting. Overseeing company performance, ensuring financial health, and upholding standards.
+
+### Full-stack Developer at Capra Consulting
+
+December 2025 – November 2026 · Oslo, Norway
+
+As a consultant from Capra, built 'Hei, huset!' for Gjensidige Forsikring: a conversational AI assistant that lets homeowners 'talk to their house' and get personalized maintenance plans and advice from their own property documents and structured housing data. I was also a technical driver for the team's AI-first way of working and a contributor to Gjensidige's group-wide AI strategy.
+
+Tech: Python, FastAPI, LangGraph, LangChain, Azure OpenAI, RAG, pgvector, PostgreSQL, React, TypeScript, MLflow, Kubernetes (AKS), ArgoCD
 
 ### Full-stack Developer at Capra Consulting
 

@@ -4,6 +4,29 @@ export type { Experience };
 
 export const experiences: Experience[] = [
   {
+    id: "pureservice-2026",
+    type: "professional",
+    company: "Pureservice",
+    companyUrl: "https://www.pureservice.com",
+    role: "AI Tech Lead",
+    location: "Oslo, Norway",
+    employmentType: "full-time",
+    startDate: "2026-12",
+    endDate: "present",
+    description:
+      "I own the AI direction at Pureservice, a Nordic service management platform that public sector organisations and businesses use to receive, route and resolve internal requests. My job is to get AI features into customers' hands, implemented, tested and measured, and to help the whole company work AI-first.",
+    highlights: [],
+    technologies: [
+      "C#",
+      ".NET",
+      "Azure OpenAI",
+      "Microsoft Agent Framework",
+      "SQL Server",
+      "Azure",
+      "Terraform",
+    ],
+  },
+  {
     id: "capra-gjensidige-2025",
     type: "professional",
     company: "Capra Consulting",
@@ -12,9 +35,9 @@ export const experiences: Experience[] = [
     location: "Oslo, Norway",
     employmentType: "full-time",
     startDate: "2025-12",
-    endDate: "present",
+    endDate: "2026-11",
     description:
-      "As a consultant from Capra, building 'Hei, huset!' for Gjensidige Forsikring: a conversational AI assistant that lets homeowners 'talk to their house' and get personalized maintenance plans and advice from their own property documents and structured housing data. I am also a technical driver for the team's AI-first way of working and a contributor to Gjensidige's group-wide AI strategy.",
+      "As a consultant from Capra, built 'Hei, huset!' for Gjensidige Forsikring: a conversational AI assistant that lets homeowners 'talk to their house' and get personalized maintenance plans and advice from their own property documents and structured housing data. I was also a technical driver for the team's AI-first way of working and a contributor to Gjensidige's group-wide AI strategy.",
     highlights: [
       "Built backend agent orchestration with LangGraph and LangChain against Azure OpenAI, including planning and update tools",
       "Implemented streaming extraction of property condition reports, with RAG indexing on PostgreSQL + pgvector, FastAPI, Celery, and Redis",

@@ -36,7 +36,7 @@ const personJsonLd = {
   url: siteConfig.url,
   mainEntityOfPage: siteConfig.url,
   image: `${siteConfig.url}/profile-picture.jpg`,
-  jobTitle: "Full-stack Developer",
+  jobTitle: "AI Tech Lead",
   email: siteConfig.email,
   address: {
     "@type": "PostalAddress",
@@ -63,18 +63,12 @@ const personJsonLd = {
   ],
   worksFor: {
     "@type": "Organization",
-    name: "Capra Consulting",
-    url: "https://capraconsulting.no/",
+    name: "Pureservice AS",
+    url: "https://www.pureservice.com/",
     address: {
       "@type": "PostalAddress",
       addressLocality: "Oslo",
       addressCountry: "NO",
-    },
-    contactPoint: {
-      "@type": "ContactPoint",
-      contactType: "Customer service",
-      email: "post@capraconsulting.no",
-      url: "https://capraconsulting.no/kontakt-oss",
     },
   },
   alumniOf: {

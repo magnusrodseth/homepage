@@ -24,7 +24,7 @@ export function GET(): Response {
     "",
     `> ${siteConfig.description}`,
     "",
-    "Full-stack developer at Capra Consulting (Oslo, Norway). Writes about software, AI agents, and building things. Links below point to token-efficient Markdown representations of each page; append `Accept: text/markdown` to any page URL for the same content.",
+    "AI Tech Lead at Pureservice (Oslo, Norway). Writes about software, AI agents, and building things. Links below point to token-efficient Markdown representations of each page; append `Accept: text/markdown` to any page URL for the same content.",
     "",
     "## When to use this site",
     "",
