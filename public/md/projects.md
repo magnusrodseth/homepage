@@ -4,13 +4,13 @@ A collection of professional work and open source projects.
 
 ## Professional experience
 
-### Full-stack Developer at Capra Consulting
+### AI Tech Lead at Pureservice
 
-December 2025 – present · Oslo, Norway
+December 2026 – present · Oslo, Norway
 
-As a consultant from Capra, building 'Hei, huset!' for Gjensidige Forsikring: a conversational AI assistant that lets homeowners 'talk to their house' and get personalized maintenance plans and advice from their own property documents and structured housing data. I am also a technical driver for the team's AI-first way of working and a contributor to Gjensidige's group-wide AI strategy.
+I own the AI direction at Pureservice, a Nordic service management platform that public sector organisations and businesses use to receive, route and resolve internal requests. My job is to get AI features into customers' hands, implemented, tested and measured, and to help the whole company work AI-first.
 
-Tech: Python, FastAPI, LangGraph, LangChain, Azure OpenAI, RAG, pgvector, PostgreSQL, React, TypeScript, MLflow, Kubernetes (AKS), ArgoCD
+Tech: C#, .NET, Azure OpenAI, Microsoft Agent Framework, SQL Server, Azure, Terraform
 
 ### Founder & Sole Developer at Eden Stack
 
@@ -24,13 +24,21 @@ Tech: TypeScript, Bun, TanStack Start, Elysia, Expo, Neon PostgreSQL, Drizzle OR
 
 July 2025 – present · Trondheim, Norway
 
-Contributing to the strategic direction and governance of Junior Consulting. Overseeing company performance, ensuring financial health, and upholding standards.
+I contribute to the strategic direction and governance of Junior Consulting. I oversee company performance, help ensure financial health, and uphold standards.
+
+### Full-stack Developer at Capra Consulting
+
+December 2025 – November 2026 · Oslo, Norway
+
+As a consultant from Capra, I built 'Hei, huset!' for Gjensidige Forsikring. It is a conversational AI assistant that lets homeowners 'talk to their house' and get personalized maintenance plans and advice from their own property documents and structured housing data. I was also a technical driver for the team's AI-first way of working and a contributor to Gjensidige's group-wide AI strategy.
+
+Tech: Python, FastAPI, LangGraph, LangChain, Azure OpenAI, RAG, pgvector, PostgreSQL, React, TypeScript, MLflow, Kubernetes (AKS), ArgoCD
 
 ### Full-stack Developer at Capra Consulting
 
 May 2025 – November 2025 · Oslo, Norway
 
-As a consultant from Capra Consulting, worked largely independently on the continued development of the Tiny Studios SaaS platform, an all-in-one management solution for dance studios.
+As a consultant from Capra Consulting, I worked largely independently on the continued development of the Tiny Studios SaaS platform, an all-in-one management solution for dance studios.
 
 Tech: Next.js, TypeScript, React, Supabase, PostgreSQL, Tailwind CSS, Zustand, SWR, Playwright
 
@@ -38,7 +46,7 @@ Tech: Next.js, TypeScript, React, Supabase, PostgreSQL, Tailwind CSS, Zustand, S
 
 October 2025 – November 2025 · Remote
 
-Built a reusable, production-grade agentic AI chatbot template ('Create Reodor App') that cut new AI projects' time from concept to production from days to hours, plus an n8n and MCP platform that democratized advanced workflow automation for non-technical staff.
+I built a reusable, production-grade agentic AI chatbot template ('Create Reodor App') that cut new AI projects' time from concept to production from days to hours, plus an n8n and MCP platform that democratized advanced workflow automation for non-technical staff.
 
 Tech: Next.js, React, TypeScript, Vercel AI SDK, Claude, Supabase, PostgreSQL, n8n, MCP, Railway
 
@@ -46,7 +54,7 @@ Tech: Next.js, React, TypeScript, Vercel AI SDK, Claude, Supabase, PostgreSQL, n
 
 July 2025 – July 2025 · Remote
 
-An MCP server, published as an npm package, that gives AI assistants direct access to shadcn/ui documentation, dependencies, and implementation examples. It removes manual doc copying and reduces the risk of using outdated components.
+I built an MCP server, published as an npm package, that gives AI assistants direct access to shadcn/ui documentation, dependencies, and implementation examples. It removes manual doc copying and reduces the risk of using outdated components.
 
 Tech: MCP, TypeScript, Node.js, JSON-RPC, Zod, npm
 
@@ -54,7 +62,7 @@ Tech: MCP, TypeScript, Node.js, JSON-RPC, Zod, npm
 
 August 2024 – July 2025 · Trondheim, Norway
 
-Oversaw staffing of 53 active tech, strategy, and design consultants on external projects. Managed internal IT systems and led platform development with focus on efficiency and automation.
+I oversaw staffing of 53 active tech, strategy, and design consultants on external projects. I managed internal IT systems and led platform development with focus on efficiency and automation.
 
 Tech: TypeScript, React, Next.js, Node.js, PostgreSQL, OpenAI API
 
@@ -62,7 +70,7 @@ Tech: TypeScript, React, Next.js, Node.js, PostgreSQL, OpenAI API
 
 June 2024 – August 2024 · Oslo, Norway
 
-Developed an MVP of a SaaS platform enabling landowners and corporations to capture carbon at scale.
+I developed an MVP of a SaaS platform enabling landowners and corporations to capture carbon at scale.
 
 Tech: Next.js, tRPC, Tailwind CSS, shadcn/ui, PostgreSQL, PostGIS, Python, Azure
 
@@ -70,7 +78,7 @@ Tech: Next.js, tRPC, Tailwind CSS, shadcn/ui, PostgreSQL, PostGIS, Python, Azure
 
 February 2022 – August 2024 · Trondheim, Norway
 
-Led multiple teams building web and mobile applications for clients, including Effisense (sensor-based waste management), Lista (a home-renovation mobile app), NTVA, and Flytlandskap. Gained experience in project management, team coordination, and customer relationships.
+I led multiple teams building web and mobile applications for clients, including Effisense (sensor-based waste management), Lista (a home-renovation mobile app), NTVA, and Flytlandskap. I gained experience in project management, team coordination, and customer relationships.
 
 Tech: TypeScript, React, React Native, Next.js, tRPC, PostgreSQL
 
@@ -78,7 +86,7 @@ Tech: TypeScript, React, React Native, Next.js, tRPC, PostgreSQL
 
 April 2023 – February 2024 · Oslo, Norway
 
-Technical lead for a SaaS platform that uses generative AI to automate the creation of complete property sales documents for one of Norway's leading real-estate brokerages, freeing brokers for higher-value work.
+I was technical lead for a SaaS platform that uses generative AI to automate the creation of complete property sales documents for one of Norway's leading real-estate brokerages, freeing brokers for higher-value work.
 
 Tech: Next.js, TypeScript, OpenAI, GPT, RAG, Embeddings, Edge Runtime, Supabase, PostgreSQL, Stripe
 
@@ -86,7 +94,7 @@ Tech: Next.js, TypeScript, OpenAI, GPT, RAG, Embeddings, Edge Runtime, Supabase,
 
 June 2023 – August 2023 · Oslo, Norway
 
-Developed a real-time map of train coordinates for Vy, Norway's largest public transport company.
+I developed a real-time map of train coordinates for Vy, Norway's largest public transport company.
 
 Tech: React, TypeScript, Chakra UI, Leaflet, Mapbox, AWS, AWS AppConfig, Kotlin, Micronaut
 
@@ -94,7 +102,7 @@ Tech: React, TypeScript, Chakra UI, Leaflet, Mapbox, AWS, AWS AppConfig, Kotlin,
 
 March 2023 – April 2023 · Remote
 
-A command-line tool written in Rust that makes it easy to feed local code context to large language models. Released as open source with 6,000+ downloads (as of April 2025) and published to crates.io.
+I wrote a command-line tool in Rust that makes it easy to feed local code context to large language models. It is open source, with 6,000+ downloads (as of April 2025) and published to crates.io.
 
 Tech: Rust, CLI, Cargo, clap, Open source
 
@@ -102,7 +110,7 @@ Tech: Rust, CLI, Cargo, clap, Open source
 
 December 2022 – December 2022 · Asker, Norway
 
-Overhauled the official SystemSoft website from scratch with serverless architecture.
+I rebuilt the official SystemSoft website from scratch with serverless architecture.
 
 Tech: Next.js, TypeScript, Tailwind CSS, Vercel
 
@@ -110,7 +118,7 @@ Tech: Next.js, TypeScript, Tailwind CSS, Vercel
 
 June 2022 – August 2022 · Oslo, Norway
 
-Developed an advisor tool for Dr. Dropin with 2000+ monthly users for recommending consultations and therapists based on questionnaire answers.
+I developed an advisor tool for Dr. Dropin with 2000+ monthly users for recommending consultations and therapists based on questionnaire answers.
 
 Tech: Next.js, TypeScript, Tailwind CSS, Google Analytics, Sanity, Docker
 
