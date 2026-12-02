@@ -14,7 +14,7 @@ export const experiences: Experience[] = [
     startDate: "2026-12",
     endDate: "present",
     description:
-      "I own the AI direction at Pureservice, a Nordic service management platform that public sector organisations and businesses use to receive, route and resolve internal requests. My job is to get AI features into customers' hands, implemented, tested and measured, and to help the whole company work AI-first.",
+      "I lead the technical direction for AI at Pureservice, a Nordic service management platform that public sector organisations and businesses use to receive, route and resolve internal requests. My job is to get AI features into customers' hands, implemented, tested and measured, and to help the whole company work AI-first.",
     highlights: [],
     technologies: [
       "C#",

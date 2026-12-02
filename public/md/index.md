@@ -4,7 +4,7 @@ My personal corner of the Internet. I am Magnus Rødseth, a developer deeply com
 
 Hey! I'm Magnus Rødseth, an AI platform developer who spends an unreasonable amount of time teaching AI agents to do his job, only to spend even more time reviewing their work.
 
-I work as AI Tech Lead at [Pureservice](https://www.pureservice.com/), where I own the AI direction of a Nordic service management platform and help the company work AI-first. On the side, I build and sell [Eden Stack](https://eden-stack.com), a production-ready monorepo for AI-native SaaS. I'm an Anthropic Claude Certified Architect and a Board Member at [Junior Consulting](https://www.juniorconsulting.no/), where I was previously Partner and Head of Technology.
+I work as AI Tech Lead at [Pureservice](https://www.pureservice.com/), where I lead the technical direction for AI on a Nordic service management platform and help the company work AI-first. On the side, I build and sell [Eden Stack](https://eden-stack.com), a production-ready monorepo for AI-native SaaS. I'm an Anthropic Claude Certified Architect and a Board Member at [Junior Consulting](https://www.juniorconsulting.no/), where I was previously Partner and Head of Technology.
 
 I hold a Master's degree in Computer Science from the [Norwegian University of Science and Technology (NTNU)](https://www.ntnu.edu/), specializing in Software Systems.
 
