@@ -8,7 +8,7 @@ A collection of professional work and open source projects.
 
 December 2026 – present · Oslo, Norway
 
-I own the AI direction at Pureservice, a Nordic service management platform that public sector organisations and businesses use to receive, route and resolve internal requests. My job is to get AI features into customers' hands, implemented, tested and measured, and to help the whole company work AI-first.
+I lead the technical direction for AI at Pureservice, a Nordic service management platform that public sector organisations and businesses use to receive, route and resolve internal requests. My job is to get AI features into customers' hands, implemented, tested and measured, and to help the whole company work AI-first.
 
 Tech: C#, .NET, Azure OpenAI, Microsoft Agent Framework, SQL Server, Azure, Terraform
 
@@ -102,7 +102,7 @@ Tech: React, TypeScript, Chakra UI, Leaflet, Mapbox, AWS, AWS AppConfig, Kotlin,
 
 March 2023 – April 2023 · Remote
 
-I wrote a command-line tool in Rust that makes it easy to feed local code context to large language models. It is open source, with 6,000+ downloads (as of April 2025) and published to crates.io.
+I wrote a command-line tool in Rust that makes it easy to feed local code context to large language models. It is open source, published to crates.io, and had 6,000+ downloads as of April 2025.
 
 Tech: Rust, CLI, Cargo, clap, Open source
 

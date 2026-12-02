@@ -4,9 +4,9 @@ Who I am, what I work on, and what I write about.
 
 ## Who I am
 
-I'm Magnus Rødseth, a developer in Oslo. I work as AI Tech Lead at [Pureservice](https://www.pureservice.com/), which makes service management software for Nordic organisations, many of them in the public sector. I own the AI direction: getting AI features to customers, tested and measured.
+I'm Magnus Rødseth, a developer in Oslo. I work as AI Tech Lead at [Pureservice](https://www.pureservice.com/), which makes service management software for Nordic organisations, many of them in the public sector. I lead the technical direction for AI and work to get AI features to customers, tested and measured.
 
-Before that, I spent a year as a [Capra Consulting](https://capraconsulting.no/) consultant building **Hei, huset!** for [Gjensidige](https://www.gjensidige.no/), a conversational AI assistant that lets homeowners talk to their house. Most of my day was agent orchestration in Python (LangGraph, LangChain, Azure OpenAI), streaming document extraction with RAG on PostgreSQL and pgvector, and the frontend that sat on top of it in React and TypeScript. The other half was dragging the team's way of working toward agents that can be trusted with real work: living `AGENTS.md` docs, domain-specific skills, and an agent-agnostic MCP setup.
+Before that, I was a [Capra Consulting](https://capraconsulting.no/) consultant building **Hei, huset!** for [Gjensidige](https://www.gjensidige.no/), a conversational AI assistant that lets homeowners talk to their house. Most of my day was agent orchestration in Python (LangGraph, LangChain, Azure OpenAI), streaming document extraction with RAG on PostgreSQL and pgvector, and the frontend that sat on top of it in React and TypeScript. The other half was dragging the team's way of working toward agents that can be trusted with real work: living `AGENTS.md` docs, domain-specific skills, and an agent-agnostic MCP setup.
 
 I hold a Master's degree in Computer Science from the [Norwegian University of Science and Technology](https://www.ntnu.edu/), specialising in Software Systems. I'm an Anthropic Claude Certified Architect and a Board Member at [Junior Consulting](https://www.juniorconsulting.no/), where I was previously Partner and Head of Technology.
 
